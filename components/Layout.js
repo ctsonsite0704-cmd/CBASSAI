@@ -3,10 +3,11 @@ import Image from 'next/image';
 import styles from '../styles/Layout.module.css';
 
 const navigation = [
-  { name: 'Solutions', href: '#solutions' },
-  { name: 'Modules', href: '#modules' },
-  { name: 'Why CBASS-AI', href: '#differentiators' },
-  { name: 'Process', href: '#process' },
+  { name: 'Objectives', href: '#objectives' },
+  { name: 'Capabilities', href: '#capabilities' },
+  { name: 'Approach', href: '#approach' },
+  { name: 'Targets', href: '#targets' },
+  { name: 'Support', href: '#support' },
   { name: 'Contact', href: '#contact' }
 ];
 
@@ -18,7 +19,7 @@ export default function Layout({ children }) {
           <Link href="/" className={styles.logoLink}>
             <Image src="/logo.svg" alt="CBASS-AI Logo" width={160} height={56} priority />
           </Link>
-          <span className={styles.tagline}>Intelligent ERP for forward-thinking enterprises</span>
+          <span className={styles.tagline}>Conversational AI voice services for public mobility</span>
         </div>
         <nav className={styles.nav}>
           {navigation.map((item) => (
@@ -27,7 +28,7 @@ export default function Layout({ children }) {
             </a>
           ))}
           <Link href="#contact" className={styles.ctaButton}>
-            Book a Demo
+            Review Plan
           </Link>
         </nav>
       </header>
@@ -36,17 +37,17 @@ export default function Layout({ children }) {
         <div>
           <Image src="/logo.svg" alt="CBASS-AI Logo" width={140} height={48} />
           <p className={styles.footerTagline}>
-            CBASS-AI by Cal Tech Services Inc. connects every dimension of your enterprise with AI-assisted
-            insights.
+            CBASS-AI by Cal Tech Services Inc. modernizes traveler information channels with governed conversational
+            AI, telephony integration, and managed service operations.
           </p>
         </div>
         <div className={styles.footerLinks}>
           <div>
-            <h4>Solutions</h4>
+            <h4>Voice Services</h4>
             <ul>
-              <li>Unified ERP Platform</li>
-              <li>AI-Augmented Workflows</li>
-              <li>Predictive Analytics</li>
+              <li>Conversational assistant</li>
+              <li>511 telephony integration</li>
+              <li>Traveler information delivery</li>
             </ul>
           </div>
           <div>
@@ -54,7 +55,7 @@ export default function Layout({ children }) {
             <ul>
               <li>hello@cbass.ai</li>
               <li>+1 (555) 012-4456</li>
-              <li>Calgary · Toronto · Remote</li>
+              <li>Calgary / Toronto / Remote</li>
             </ul>
           </div>
         </div>

@@ -30,15 +30,17 @@
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--muted);
+  max-width: 270px;
 }
 
 .nav {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 .navLink {
+  font-size: 0.95rem;
   font-weight: 500;
   color: var(--text);
   transition: color 0.2s ease;

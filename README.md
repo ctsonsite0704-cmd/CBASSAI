@@ -1,7 +1,8 @@
-# CBASS-AI Website
+# CBASS-AI SoCal 511 Voice Services Site
 
-Marketing site for the CBASS-AI ERP platform built with Next.js and React. The site highlights solutions, modular
-capabilities, delivery approach, and provides a consultation request form for prospects.
+Proposal landing page for CBASS-AI by Cal Tech Services Inc. built with Next.js and React. The site presents a SoCal
+511 voice-services modernization approach, including conversational AI assistant capabilities, 511 telephony
+integration, operating targets, implementation approach, and managed support.
 
 ## Getting Started
 
