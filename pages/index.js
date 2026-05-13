@@ -1,190 +1,205 @@
 import Layout from '../components/Layout';
 import styles from '../styles/Home.module.css';
 
-const solutions = [
+const objectives = [
   {
-    title: 'Connected Operations',
+    title: 'Lower Operating Costs',
     description:
-      'Digitize core finance, supply chain, HR, and field services workflows on one secure, cloud-native platform.'
+      'Modernize the 511 voice channel with cloud operations, automation, and analytics designed to reach one dollar or less per interaction.'
   },
   {
-    title: 'AI-Augmented Decisions',
+    title: 'Emergency-Ready Updates',
     description:
-      'Layer predictive insights over every transaction with embedded analytics and conversational intelligence.'
+      'Publish timely traveler advisories during incidents, major events, and severe disruptions across the same assistant experience.'
   },
   {
-    title: 'Composable Integrations',
+    title: 'Customer-Focused Usability',
     description:
-      'Accelerate time-to-value with low-code connectors for CRM, industrial IoT, and legacy systems.'
+      'Let callers speak naturally, interrupt, correct, and complete common travel tasks in as few conversational turns as possible.'
   }
 ];
 
-const modules = [
+const capabilities = [
   {
-    name: 'Finance Command Center',
-    details: 'Adaptive planning, multi-entity consolidation, and AI-driven cashflow forecasts.'
+    name: 'Conversational Digital Assistant',
+    details:
+      'Natural speech understanding, expressive text-to-speech, barge-in support, and concise confirmations for voice-first interactions.'
   },
   {
-    name: 'Operations Grid',
-    details: 'Orchestrate inventory, production, and logistics with live telemetry from your facilities.'
+    name: '511 Telephony Integration',
+    details:
+      'Carrier-ready call routing, IVR replacement, failover paths, call recording policies, and operational controls for the 5-1-1 number.'
   },
   {
-    name: 'People & Talent Hub',
-    details: 'Automate onboarding, skills management, and compliance while elevating employee experiences.'
+    name: 'Traveler Information Services',
+    details:
+      'Real-time traffic, transit, rideshare, road assistance, incident, and event information for Los Angeles, Orange, Riverside, San Bernardino, and Ventura counties.'
   },
   {
-    name: 'Customer Continuum',
-    details: 'Unify sales, service, and field operations with proactive service recommendations.'
+    name: 'Multichannel Access',
+    details:
+      'Voice and text interfaces that can extend across phones, web, mobile apps, smart devices, and compatible partner platforms.'
   }
 ];
 
-const differentiators = [
+const servicePillars = [
   {
-    title: 'Industry-Calibrated Templates',
-    text: 'Jump-start ERP modernization with prebuilt workflows tailored for energy, utilities, and public sector teams.'
+    title: 'Public-Sector Governance',
+    text:
+      'Requirements traceability, security controls, accessibility reviews, documentation, and acceptance criteria aligned to a multi-agency traveler information service.'
   },
   {
-    title: 'Governed AI Workspace',
-    text: 'Control how models are trained, deployed, and audited with enterprise-grade security and role-aware access.'
+    title: 'Humanlike, Auditable AI',
+    text:
+      'Conversation models are tuned with approved intents, fallback paths, transcript analytics, and quality controls so the assistant stays helpful and accountable.'
   },
   {
-    title: 'Time-to-Value Delivery',
-    text: 'Iterative sprints, co-innovation labs, and a dedicated success squad ensure measurable outcomes every 90 days.'
+    title: 'Scalable Service Operations',
+    text:
+      'Cloud-native infrastructure, observability, incident response, capacity planning, and continuous improvement support long-term reliability and growth.'
   }
 ];
 
 const steps = [
   {
-    title: 'Discover & Prioritize',
-    text: 'Vision workshops align executive goals with operational realities and identify automation opportunities.'
+    title: 'Discover & Baseline',
+    text:
+      'Inventory the current IVR, data feeds, phone routing, caller journeys, reporting needs, and agency operating procedures.'
   },
   {
-    title: 'Design & Integrate',
-    text: 'Solution architects configure CBASS-AI modules, unify data sources, and establish security guardrails.'
+    title: 'Design & Prototype',
+    text:
+      'Define intents, conversation flows, voice personality, integrations, fallback policies, and a measurable pilot for priority use cases.'
   },
   {
-    title: 'Adopt & Optimize',
-    text: 'Change enablement, live dashboards, and continuous AI tuning keep teams confident and outcomes transparent.'
+    title: 'Integrate & Validate',
+    text:
+      'Connect traveler data, telephony, monitoring, analytics, and administration workflows while testing accuracy, latency, accessibility, and resilience.'
+  },
+  {
+    title: 'Launch & Improve',
+    text:
+      'Transition callers from menu-based IVR to the digital assistant, monitor service quality, tune intents, and expand channels over time.'
   }
 ];
 
-const testimonials = [
+const targets = [
   {
-    quote:
-      'CBASS-AI gave us a single source of truth and predictive foresight across finance and field operations in under six months.',
-    name: 'Jordan Lee',
-    role: 'VP of Digital Transformation, Northern Grid Utilities'
+    value: '100K+',
+    label: 'monthly interactions target'
   },
   {
-    quote:
-      'Their co-innovation sprint uncovered process automation we never thought possible—our teams now collaborate in real time.',
-    name: 'Priya Desai',
-    role: 'CIO, Velocity Logistics'
+    value: '$1',
+    label: 'or less per interaction'
+  },
+  {
+    value: '95%',
+    label: 'task completion rate goal'
+  },
+  {
+    value: '24/7',
+    label: 'monitoring and support posture'
   }
 ];
+
+const supportItems = [
+  'Performance dashboards for task completion, containment, latency, caller satisfaction, and cost per interaction.',
+  'Managed content workflows for incidents, construction impacts, special events, and emergency notices.',
+  'Ongoing AI tuning, regression testing, accessibility reviews, and knowledge-base governance.',
+  'Operational runbooks, service-level reporting, issue escalation, and coordination with LA SAFE and partner agencies.'
+];
+
+const coverageCounties = ['Los Angeles', 'Orange', 'Riverside', 'San Bernardino', 'Ventura'];
 
 export default function Home() {
   return (
     <Layout>
       <section className={styles.hero}>
         <div className={styles.heroContent}>
-          <p className={styles.overline}>Enterprise Resource Planning, Reimagined</p>
+          <p className={styles.overline}>Information System Voice Services</p>
           <h1>
-            CBASS-AI<br />
-            <span>ERP intelligence that adapts as fast as you do</span>
+            SoCal 511
+            <br />
+            <span>voice services modernization</span>
           </h1>
           <p className={styles.subtitle}>
-            Cal Tech Services Inc. combines decades of ERP expertise with a modern AI core, giving IT leaders a
-            platform that scales decisions, compliance, and customer experiences.
+            Cal Tech Services Inc. proposes a conversational, AI-enabled digital assistant that replaces the existing
+            menu-based IVR with natural, low-latency voice and text interactions for Southern California travelers.
           </p>
           <div className={styles.heroActions}>
             <a className={styles.primaryButton} href="#contact">
-              Schedule a Strategy Call
+              Discuss the Work Plan
             </a>
-            <a className={styles.secondaryButton} href="#solutions">
-              Explore Platform
+            <a className={styles.secondaryButton} href="#capabilities">
+              Review Capabilities
             </a>
           </div>
           <div className={styles.metrics}>
-            <div>
-              <strong>45%</strong>
-              <span>Faster close cycles</span>
-            </div>
-            <div>
-              <strong>30%</strong>
-              <span>Increase in workforce productivity</span>
-            </div>
-            <div>
-              <strong>24/7</strong>
-              <span>AI copilots supporting every role</span>
-            </div>
+            {targets.slice(0, 3).map((target) => (
+              <div key={target.label}>
+                <strong>{target.value}</strong>
+                <span>{target.label}</span>
+              </div>
+            ))}
           </div>
         </div>
         <div className={styles.heroCard}>
-          <h3>Trusted by digital-first operations teams</h3>
+          <h3>Serving the SoCal 511 region</h3>
           <ul>
-            <li>Energy & Utilities</li>
-            <li>Advanced Manufacturing</li>
-            <li>Public Sector Services</li>
-            <li>Transportation & Logistics</li>
+            {coverageCounties.map((county) => (
+              <li key={county}>{county} County</li>
+            ))}
           </ul>
-          <p>ISO 27001 · SOC 2 Type II · Data residency in Canada & US</p>
+          <p>Traffic, transit, rideshare, traveler assistance, incident, and event information through 511.</p>
         </div>
       </section>
 
-      <section id="solutions" className={styles.solutions}>
+      <section id="objectives" className={styles.solutions}>
         <div className={styles.sectionHeader}>
-          <p className={styles.overline}>Solutions</p>
-          <h2>Bring every operation into one adaptive ERP fabric</h2>
+          <p className={styles.overline}>Project Objectives</p>
+          <h2>A traveler information voice service built for adoption, speed, and trust</h2>
           <p>
-            CBASS-AI weaves operational intelligence into daily workflows so teams can move from reactive reporting to
-            proactive orchestration.
+            The modernization effort focuses on increasing usage, improving task completion, lowering operating costs,
+            and keeping travelers informed when conditions change quickly.
           </p>
         </div>
         <div className={styles.cardGrid}>
-          {solutions.map((solution) => (
-            <article key={solution.title} className={styles.card}>
-              <h3>{solution.title}</h3>
-              <p>{solution.description}</p>
+          {objectives.map((objective) => (
+            <article key={objective.title} className={styles.card}>
+              <h3>{objective.title}</h3>
+              <p>{objective.description}</p>
             </article>
           ))}
         </div>
       </section>
 
-      <section id="modules" className={styles.modules}>
+      <section id="capabilities" className={styles.modules}>
         <div className={styles.sectionHeader}>
-          <p className={styles.overline}>Platform Modules</p>
-          <h2>Composable building blocks for enterprise agility</h2>
+          <p className={styles.overline}>Voice Service Capabilities</p>
+          <h2>Replacing menu prompts with natural traveler conversations</h2>
+          <p>
+            The solution combines conversational AI, approved traveler information sources, telephony integration, and
+            managed operations into a single customer-facing service.
+          </p>
         </div>
         <div className={styles.moduleList}>
-          {modules.map((module) => (
-            <article key={module.name}>
-              <h3>{module.name}</h3>
-              <p>{module.details}</p>
+          {capabilities.map((capability) => (
+            <article key={capability.name}>
+              <h3>{capability.name}</h3>
+              <p>{capability.details}</p>
             </article>
           ))}
         </div>
       </section>
 
-      <section id="differentiators" className={styles.differentiators}>
+      <section id="approach" className={styles.process}>
         <div className={styles.sectionHeader}>
-          <p className={styles.overline}>Why CBASS-AI</p>
-          <h2>Secure, scalable, and measurable transformation</h2>
-        </div>
-        <div className={styles.cardGrid}>
-          {differentiators.map((item) => (
-            <article key={item.title} className={styles.card}>
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section id="process" className={styles.process}>
-        <div className={styles.sectionHeader}>
-          <p className={styles.overline}>Delivery Process</p>
-          <h2>Partnership designed around velocity and governance</h2>
+          <p className={styles.overline}>Implementation Approach</p>
+          <h2>Structured delivery with measurable acceptance at every stage</h2>
+          <p>
+            The work plan can be executed through agile, spiral, vee, or hybrid systems engineering methods while
+            preserving requirements traceability and agency review points.
+          </p>
         </div>
         <div className={styles.stepGrid}>
           {steps.map((step, index) => (
@@ -197,31 +212,56 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={styles.testimonials}>
+      <section id="targets" className={styles.targetSection}>
         <div className={styles.sectionHeader}>
-          <p className={styles.overline}>Customer Outcomes</p>
-          <h2>Resilient enterprises run on CBASS-AI</h2>
+          <p className={styles.overline}>Operating Targets</p>
+          <h2>Performance management for a high-volume public service</h2>
+          <p>
+            Success is tracked through service adoption, caller outcomes, system responsiveness, content freshness, and
+            operational cost controls.
+          </p>
         </div>
-        <div className={styles.testimonialGrid}>
-          {testimonials.map((testimonial) => (
-            <blockquote key={testimonial.name}>
-              <p>“{testimonial.quote}”</p>
-              <footer>
-                <strong>{testimonial.name}</strong>
-                <span>{testimonial.role}</span>
-              </footer>
-            </blockquote>
+        <div className={styles.targetGrid}>
+          {targets.map((target) => (
+            <article key={target.label}>
+              <strong>{target.value}</strong>
+              <span>{target.label}</span>
+            </article>
           ))}
         </div>
       </section>
 
+      <section id="support" className={styles.differentiators}>
+        <div className={styles.sectionHeader}>
+          <p className={styles.overline}>Long-Term Support</p>
+          <h2>Reliable operations, continuous tuning, and partner-ready reporting</h2>
+          <p>
+            The modernized SoCal 511 voice service is designed as an ongoing managed capability, not a one-time IVR
+            replacement.
+          </p>
+        </div>
+        <div className={styles.cardGrid}>
+          {servicePillars.map((item) => (
+            <article key={item.title} className={styles.card}>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+        <ul className={styles.supportList}>
+          {supportItems.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </section>
+
       <section id="contact" className={styles.contact}>
         <div className={styles.sectionHeader}>
-          <p className={styles.overline}>Get Started</p>
-          <h2>Let’s map your ERP modernization journey</h2>
+          <p className={styles.overline}>Next Step</p>
+          <h2>Align the proposal response to LA SAFE requirements</h2>
           <p>
-            Share your priorities and we will assemble a tailored roadmap with milestones, success metrics, and the
-            right experts.
+            Share the remaining scope details, incumbent IVR documentation, call volumes, data-source inventory, and
+            service-level expectations so the final implementation plan can be refined.
           </p>
         </div>
         <form className={styles.contactForm}>
@@ -235,13 +275,18 @@ export default function Home() {
           </div>
           <div>
             <label htmlFor="company">Organization</label>
-            <input id="company" name="company" type="text" placeholder="Cal Tech Services" />
+            <input id="company" name="company" type="text" placeholder="LA SAFE" />
           </div>
           <div className={styles.fullWidth}>
-            <label htmlFor="message">How can we help?</label>
-            <textarea id="message" name="message" rows="4" placeholder="Tell us about your ERP goals and timelines" />
+            <label htmlFor="message">Proposal priorities</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us about traveler information feeds, call routing, reporting, and launch requirements"
+            />
           </div>
-          <button type="submit">Request Consultation</button>
+          <button type="submit">Request Work Plan Review</button>
         </form>
       </section>
     </Layout>
